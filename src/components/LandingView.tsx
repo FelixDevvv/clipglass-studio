@@ -11,6 +11,7 @@ import {
   Wand2,
 } from 'lucide-react';
 import type { CaptionStyle, DemoProject } from '../types';
+import { assetUrl } from '../lib/api';
 import { SubtitleRenderer } from './SubtitleRenderer';
 
 interface LandingViewProps {
@@ -154,7 +155,7 @@ export const LandingView: React.FC<LandingViewProps> = ({
       {/* Showcase Grid */}
       <section className="hero-showcase-grid">
         <div className="showcase-card glass" onClick={() => onTryDemo(demos[0]?.id || 'demo-podcast-ia')} style={{ cursor: 'pointer' }}>
-          <img src="/assets/demo_podcast.jpg" alt="Podcast demo preview" className="showcase-media" />
+          <img src={assetUrl('/assets/demo_podcast.jpg')} alt="Podcast demo preview" className="showcase-media" />
           <div className="showcase-scrim" />
 
           <div className="showcase-inner" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center' }}>
@@ -198,7 +199,7 @@ export const LandingView: React.FC<LandingViewProps> = ({
         </div>
 
         <div className="showcase-card glass" onClick={onEnterDashboard} style={{ cursor: 'pointer' }}>
-          <img src="/assets/broll_tech.jpg" alt="B-Roll Liquid Glass preview" className="showcase-media" />
+          <img src={assetUrl('/assets/broll_tech.jpg')} alt="B-Roll Liquid Glass preview" className="showcase-media" />
           <div className="showcase-scrim" />
           <div className="showcase-inner" style={{ display: 'flex', justifyContent: 'space-between' }}>
             <span className="glass-pill" style={{ padding: '6px 12px', fontSize: 11.5, fontWeight: 700 }}>

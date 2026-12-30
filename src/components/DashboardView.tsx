@@ -10,6 +10,7 @@ import {
   Wand2,
 } from 'lucide-react';
 import type { CaptionStyle, DemoProject, Project } from '../types';
+import { assetUrl } from '../lib/api';
 
 interface DashboardViewProps {
   demos: DemoProject[];
@@ -61,7 +62,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
   const recipes = [
     {
       title: 'Recorta vídeos largos en clips',
-      thumb: '/assets/demo_podcast.jpg',
+      thumb: assetUrl('/assets/demo_podcast.jpg'),
       onClick: () => {
         setAspectRatio('9:16');
         setCaptionStyleId('opus-gradient');
@@ -70,7 +71,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
     },
     {
       title: 'Clipea directos de gaming',
-      thumb: '/assets/demo_gaming.jpg',
+      thumb: assetUrl('/assets/demo_gaming.jpg'),
       onClick: () => {
         setAspectRatio('9:16');
         setCaptionStyleId('hormozi-bold');
@@ -79,7 +80,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
     },
     {
       title: 'Autoedición B-Roll + IA',
-      thumb: '/assets/broll_tech.jpg',
+      thumb: assetUrl('/assets/broll_tech.jpg'),
       onClick: () => {
         setAspectRatio('9:16');
         setCaptionStyleId('opus-glass-pill');
@@ -88,7 +89,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
     },
     {
       title: 'Añade subtítulos Opus',
-      thumb: '/assets/demo_podcast.jpg',
+      thumb: assetUrl('/assets/demo_podcast.jpg'),
       onClick: () => {
         setCaptionStyleId('opus-gradient');
         fileRef.current?.click();
