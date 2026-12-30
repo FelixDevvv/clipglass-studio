@@ -1,0 +1,13 @@
+.git/
+.env*
+.venv/
+venv/
+__pycache__/
+*.pyc
+node_modules/
+uploads/*
+exports/*
+src/
+*.map
+*.d.ts
+*.tsbuildinfo
